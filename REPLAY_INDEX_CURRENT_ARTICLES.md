@@ -35,3 +35,7 @@ Each C# program below that uses exact fractions must be compiled together with `
 | `six_even_census_independent_check`, `six_even_placement_rules_check`, `seven_even_census_independent_check`, `six_seven_overlay_bounds_check` | Collatz, local six- and seven-even censuses and their overlay. Their large census data files are not stored in this repository |
 
 The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip` under their `tmp/...` paths; several of them execute the resource-limit header of `tmp/k2_overlap/audit.py`. The C# programs reimplement the same algorithms on the same inputs: they check arithmetic and transcription, not the design of the arguments, and imported theorems (the uniform source count) are not re-proved. Not included: the uniform-complement producer certificate (only its reconstruction exists) and the local census data files.
+
+## Smooth odd transitions and wave starts
+
+`verifiers/smooth_odd_transitions/smooth_replay.zip` checks the 15 odd 13-smooth transitions and two wave starts (3 and 43), with 308 exact Pell equations and an independent finite scan of 864,483 odd smooth inputs through 10^30. Completeness uses the classical Størmer lemma; see the package README.

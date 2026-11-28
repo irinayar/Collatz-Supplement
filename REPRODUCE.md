@@ -9,3 +9,6 @@
 7. **What is not covered.** Monte Carlo and bounded-range programs corroborate, and do not replace, exact computations; the manuscript states the status of each result.
 
 Status note: the Python scripts were run by their authors in their own environments; they have not all been re-run in this exact layout.
+
+## Smooth odd transitions
+Extract `verifiers/smooth_odd_transitions/smooth_replay.zip` into a temporary folder. From that folder run `sha256sum -c SHA256SUMS`, then `node verify.cjs > actual.json` and `cmp expected.json actual.json` (Node.js 18+). Exact Pell enumeration uses the classical Størmer lemma for completeness; the finite scan through 10^30 is a separate check. The catalogue and two wave starts are not a convergence proof.

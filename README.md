@@ -13,6 +13,7 @@ Supplementary material for the Collatz manuscripts (version v8 onward) by Irina 
 | `verifiers/exact_checks_2026-11-25/` | C# checks added 25 November 2026: equal-count displacements, smaller-origin rule families, ancestor and crossing bounds, certificate pullbacks and a residual counting model; see its README |
 | `verifiers/exact_checks_2026-11-26/` | C# checks added 26 November 2026: first-crossing windows, the depth-41 ternary closure, smaller-origin and meeting families, union densities of the listed classes and equal-count checks; see its README |
 | `verifiers/exact_checks_2026-11-27/` | C# checks added 27 November 2026: meeting families, count-layer and later-endpoint censuses, exclusions, local cell counts and fixed-base recounts; see its README |
+| `verifiers/smooth_odd_transitions/smooth_replay.zip` | Exact smooth odd-transition catalogue and wave-start enumeration (Node.js; see reproduction instructions) |
 | `REPLAY_INDEX_CURRENT_ARTICLES.md` | Which program verifies which section of the current articles |
 | `REPRODUCE.md` | How to verify hashes and rerun the checks |
 | `MANIFEST_SHA256.txt` | SHA-256 of every file except itself |
