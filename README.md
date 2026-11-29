@@ -18,6 +18,7 @@ Supplementary material for the Collatz manuscripts (version v8 onward) by Irina 
 | `verifiers/inverse_prefix_peak/` | Exact minimum inverse-prefix peak profile through 58 odd inverses (C++17) |
 | `verifiers/inverse_policy_mean/` | Finite inverse-policy mean-exponent certificate (C++17) |
 | `verifiers/smaller_origin_words/` | Exact 23-step smaller-origin word enumeration (Node.js) |
+| `verifiers/low_state_words/` | Exact low-state parity-word counts (Node.js) |
 | `REPLAY_INDEX_CURRENT_ARTICLES.md` | Which program verifies which section of the current articles |
 | `REPRODUCE.md` | How to verify hashes and rerun the checks |
 | `MANIFEST_SHA256.txt` | SHA-256 of every file except itself |

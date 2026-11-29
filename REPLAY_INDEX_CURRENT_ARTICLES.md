@@ -55,3 +55,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Exact 23-step smaller-origin words
 
 `verifiers/smaller_origin_words/replay.cjs` exhausts all 245157 words of length 23 with 16 odd letters and verifies ten legal smaller-origin identities, six outside the earlier congruence class.
+
+## Exact low-state parity-word counts
+
+`verifiers/low_state_words/verify.cjs` gives the exact coefficient-word counts after two low-state smaller-origin rules and independent block and representative controls. No limiting ratio is claimed.

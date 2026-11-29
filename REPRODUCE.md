@@ -24,3 +24,7 @@ From `verifiers/inverse_policy_mean/`, run `g++ -O3 -std=c++17 replay.cpp -o rep
 
 ## Exact 23-step smaller-origin words
 From `verifiers/smaller_origin_words/`, run `node replay.cjs > actual.csv && cmp expected.csv actual.csv`. See the README for the exhaustive congruence and affine progression checks.
+
+## Exact low-state parity-word counts
+
+From `verifiers/low_state_words/`, run `node verify.cjs > actual.csv` and compare `sha256sum actual.csv` with the expected hash in the folder README. Exact integer counts through length 6000 and independent finite controls.
