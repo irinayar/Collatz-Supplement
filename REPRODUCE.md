@@ -21,3 +21,6 @@ From `verifiers/inverse_prefix_peak/`, run `g++ -O3 -std=c++17 replay.cpp -o rep
 
 ## Finite inverse-policy mean exponent
 From `verifiers/inverse_policy_mean/`, run `g++ -O3 -std=c++17 replay.cpp -o replay && ./replay > actual.log`. See the README for the exact numerator threshold, platform-dependent bias proposal, and separate stationary-law dependency.
+
+## Exact 23-step smaller-origin words
+From `verifiers/smaller_origin_words/`, run `node replay.cjs > actual.csv && cmp expected.csv actual.csv`. See the README for the exhaustive congruence and affine progression checks.

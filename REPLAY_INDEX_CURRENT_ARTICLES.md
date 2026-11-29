@@ -51,3 +51,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Finite inverse-policy mean-exponent certificate
 
 `verifiers/inverse_policy_mean/replay.cpp` checks all unit residue lifts at precisions through 13, certifying a mean-exponent bound below 1.80086 at precision 13. The stationary-law transfer is separate.
+
+## Exact 23-step smaller-origin words
+
+`verifiers/smaller_origin_words/replay.cjs` exhausts all 245157 words of length 23 with 16 odd letters and verifies ten legal smaller-origin identities, six outside the earlier congruence class.
