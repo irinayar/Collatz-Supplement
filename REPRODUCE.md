@@ -15,3 +15,6 @@ Extract `verifiers/smooth_odd_transitions/smooth_replay.zip` into a temporary fo
 
 ## Closed inverse-completion height
 Run `node verifiers/closed_completion_height/verify.cjs > actual.json` and `cmp verifiers/closed_completion_height/expected.json actual.json`. See the folder README for the all-parameter certificate and scope.
+
+## Exact inverse-prefix peak profile
+From `verifiers/inverse_prefix_peak/`, run `g++ -O3 -std=c++17 replay.cpp -o replay && ./replay > actual.csv && cmp expected.csv actual.csv`. GCC or Clang with unsigned 128-bit support is required. See the folder README for the exhaustive finite cutoff.

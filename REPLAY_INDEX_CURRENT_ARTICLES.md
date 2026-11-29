@@ -43,3 +43,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Closed inverse-completion height
 
 `verifiers/closed_completion_height/verify.cjs` checks the 12 compulsory prefixes, the seven-root closed forest and the attaining 82-step affine witness for the explicit arithmetic progressions described in its README.
+
+## Inverse-prefix peak profile
+
+`verifiers/inverse_prefix_peak/replay.cpp` computes the exact minimum homogeneous peak for inverse words with 1 through 58 odd inverses, including the ratio 1/4096 at 58. The finite cutoff is justified in the folder README.
