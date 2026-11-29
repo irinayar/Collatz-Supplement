@@ -63,3 +63,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Exact first-step interval arithmetic
 
 `verifiers/first_step_interval/verify.cjs` checks two word counts at depth 70, the finite-interval arithmetic with k=64 and b=36, the entropy margin, and a seven-step affine pullback. The interpretation of the interval remainder relies on the separate analytical estimates.
+
+## Restricted affine meeting union
+
+`verifiers/restricted_meeting_union/verify.cjs` verifies 49 affine smaller-origin cylinders, their 89 residues modulo 6561, and the dyadic union and 14-step descent classification.

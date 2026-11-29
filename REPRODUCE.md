@@ -32,3 +32,7 @@ From `verifiers/low_state_words/`, run `node verify.cjs > actual.csv` and compar
 ## Exact first-step interval arithmetic and affine pullback
 
 From `verifiers/first_step_interval/`, run `node verify.cjs > actual.txt && cmp expected.txt actual.txt`. See the README for the scope of the integer arithmetic, entropy margin, finite orbit-union control and full affine certificate.
+
+## Restricted affine meeting union
+
+From `verifiers/restricted_meeting_union/`, run `node verify.cjs > actual.json && cmp expected.json actual.json`. The README distinguishes exact class densities from finite controls.
