@@ -16,6 +16,7 @@ Supplementary material for the Collatz manuscripts (version v8 onward) by Irina 
 | `verifiers/smooth_odd_transitions/smooth_replay.zip` | Exact smooth odd-transition catalogue and wave-start enumeration (Node.js; see reproduction instructions) |
 | `verifiers/closed_completion_height/` | Exact closed inverse-completion height certificate (Node.js) |
 | `verifiers/inverse_prefix_peak/` | Exact minimum inverse-prefix peak profile through 58 odd inverses (C++17) |
+| `verifiers/inverse_policy_mean/` | Finite inverse-policy mean-exponent certificate (C++17) |
 | `REPLAY_INDEX_CURRENT_ARTICLES.md` | Which program verifies which section of the current articles |
 | `REPRODUCE.md` | How to verify hashes and rerun the checks |
 | `MANIFEST_SHA256.txt` | SHA-256 of every file except itself |

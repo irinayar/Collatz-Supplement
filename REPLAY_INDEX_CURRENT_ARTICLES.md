@@ -47,3 +47,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Inverse-prefix peak profile
 
 `verifiers/inverse_prefix_peak/replay.cpp` computes the exact minimum homogeneous peak for inverse words with 1 through 58 odd inverses, including the ratio 1/4096 at 58. The finite cutoff is justified in the folder README.
+
+## Finite inverse-policy mean-exponent certificate
+
+`verifiers/inverse_policy_mean/replay.cpp` checks all unit residue lifts at precisions through 13, certifying a mean-exponent bound below 1.80086 at precision 13. The stationary-law transfer is separate.
