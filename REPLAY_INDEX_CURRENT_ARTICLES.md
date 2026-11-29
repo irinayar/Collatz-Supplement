@@ -67,3 +67,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Restricted affine meeting union
 
 `verifiers/restricted_meeting_union/verify.cjs` verifies 49 affine smaller-origin cylinders, their 89 residues modulo 6561, and the dyadic union and 14-step descent classification.
+
+## Good-word overlap and run-budget checks
+
+`verifiers/good_word_overlap/verify.cjs` verifies exact residue overlap and suffix congruences in 116 parameter cases, together with two finite paths and run-budget recurrence evaluations.

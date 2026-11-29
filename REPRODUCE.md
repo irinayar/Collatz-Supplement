@@ -36,3 +36,7 @@ From `verifiers/first_step_interval/`, run `node verify.cjs > actual.txt && cmp 
 ## Restricted affine meeting union
 
 From `verifiers/restricted_meeting_union/`, run `node verify.cjs > actual.json && cmp expected.json actual.json`. The README distinguishes exact class densities from finite controls.
+
+## Good-word overlap and run-budget checks
+
+From `verifiers/good_word_overlap/`, run `node verify.cjs > actual.txt && cmp expected.txt actual.txt`. The README specifies the finite parameter range and the scope of the recurrence evaluations.

@@ -1,0 +1,11 @@
+k=8 t=1: G=45,220 overlap=82/19683 bound=1022699520/80621568 product=6142/129140163 pairs=184
+k=8 t=2: G=45,286 overlap=137/59049 bound=4918302720/483729408 product=8177/387420489 pairs=285
+k=8 t=3: G=45,1364 overlap=447/177147 bound=66881064960/5804752896 product=36741/1162261467 pairs=1024
+k=8 t=4: G=45,6157 overlap=1481/531441 bound=567705231360/69657034752 product=157102/3486784401 pairs=3697
+k=8 t=5: G=45,8536 overlap=2569/1594323 bound=3931275202560/417942208512 product=223776/10460353203 pairs=6013
+overlap cases=116 longer words=344256 compatible pairs=383399 overlap residues (sum over cases)=134509
+x=81 origin=63 reaches=244 proper length=53 odd inputs=34 odd runs=12
+x=81 origin=71 reaches=244 proper length=50 odd inputs=32 odd runs=13
+cutoffs x=81: 11, 27, 49, 81, 129, 203
+cutoffs x=100001: 31, 79, 153, 267, 445, 725
+PASS

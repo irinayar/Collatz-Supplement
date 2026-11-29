@@ -21,6 +21,7 @@ Supplementary material for the Collatz manuscripts (version v8 onward) by Irina 
 | `verifiers/low_state_words/` | Exact low-state parity-word counts (Node.js) |
 | `verifiers/first_step_interval/` | Exact first-step interval arithmetic and affine pullback (Node.js) |
 | `verifiers/restricted_meeting_union/` | Exact affine smaller-origin and restricted union check (Node.js) |
+| `verifiers/good_word_overlap/` | Exact good-word overlap and run-budget checks (Node.js) |
 | `REPLAY_INDEX_CURRENT_ARTICLES.md` | Which program verifies which section of the current articles |
 | `REPRODUCE.md` | How to verify hashes and rerun the checks |
 | `MANIFEST_SHA256.txt` | SHA-256 of every file except itself |
