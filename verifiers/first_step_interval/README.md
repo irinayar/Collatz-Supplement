@@ -1,0 +1,11 @@
+# Exact first-step interval arithmetic and affine pullback
+
+Run `node verify.cjs > actual.txt && cmp expected.txt actual.txt` with Node.js 18 or later. No dependencies or external inputs are required. All large quantities are BigInt integers, including the entropy-margin certificate.
+
+For the shortcut map T (even x -> x/2, odd x -> (3x+1)/2), the program checks the arithmetic of a finite-interval bound with M=2075*2^60, Q=M/2, D=70, k=64, b=36. It computes the two word counts N_D and S_D by exact recurrences, the rational height maximum H(D), P_D, V(k,b), and the integer remainder after subtracting the stated upper bounds. These numerical checks do not independently prove the analytical estimates that interpret the remainder as a count of odd starts without a proper first-step partner.
+
+The entropy check uses p=log_3(2)>6309/10000 and the positive even-power expansion of ln(2)*(1-H_2(p)), where H_2 is binary entropy. The first three terms in d=p-1/2 are 2d^2+(4/3)d^4+(32/15)d^6. Four terms of the atanh series for ln(2), plus a geometric tail bound, give ln(2)<6932/10000. The exact inequalities imply 1-H_2(p)>1/20. The integer geometric inequality is also checked.
+
+For the orbit-union inequality, all maps on sets of one through four elements, all seed subsets and all test subsets, and k=0 through 5 are checked. This is a finite control, not a general proof. The general inequality follows by exposing each forward orbit until it repeats or enters a previously exposed orbit. On each new simple chain the map is injective except possibly at its terminal point. Removing at most one terminal point per chain gives |A|<=|f(A)|+P for every finite A in the union of P orbits; iteration yields |V intersect J|<=|f^k(J)|+kP.
+
+The affine pullback verifies all h>=0, not only sampled h: x=6207957767832752623+1494186269970473680896*h, m=32*(2x+1)/81-1. The integrality, constant parity, positive smaller-origin condition, and seven-step affine equality T^7(m)=T(x) are checked exactly. At h=2, M<x<2M and 0<m<M. The reduction certifies that progression member if all positive integers below M are already certified. Neither the interval calculation nor the pullback proves convergence for all integers.

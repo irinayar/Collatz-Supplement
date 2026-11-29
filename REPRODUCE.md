@@ -28,3 +28,7 @@ From `verifiers/smaller_origin_words/`, run `node replay.cjs > actual.csv && cmp
 ## Exact low-state parity-word counts
 
 From `verifiers/low_state_words/`, run `node verify.cjs > actual.csv` and compare `sha256sum actual.csv` with the expected hash in the folder README. Exact integer counts through length 6000 and independent finite controls.
+
+## Exact first-step interval arithmetic and affine pullback
+
+From `verifiers/first_step_interval/`, run `node verify.cjs > actual.txt && cmp expected.txt actual.txt`. See the README for the scope of the integer arithmetic, entropy margin, finite orbit-union control and full affine certificate.
