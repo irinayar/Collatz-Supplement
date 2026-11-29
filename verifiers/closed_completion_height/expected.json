@@ -1,0 +1,16 @@
+{
+  "prefixNodes": 9210,
+  "terminalPrefixes": 12,
+  "competitivePrefixes": 7,
+  "forest": {
+    "expanded": 37,
+    "cap": 15,
+    "div3": 9,
+    "maxDepth": 13
+  },
+  "forestNodes": 61,
+  "witnessSteps": 82,
+  "peakAt": [
+    25
+  ]
+}

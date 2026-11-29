@@ -12,3 +12,6 @@ Status note: the Python scripts were run by their authors in their own environme
 
 ## Smooth odd transitions
 Extract `verifiers/smooth_odd_transitions/smooth_replay.zip` into a temporary folder. From that folder run `sha256sum -c SHA256SUMS`, then `node verify.cjs > actual.json` and `cmp expected.json actual.json` (Node.js 18+). Exact Pell enumeration uses the classical Størmer lemma for completeness; the finite scan through 10^30 is a separate check. The catalogue and two wave starts are not a convergence proof.
+
+## Closed inverse-completion height
+Run `node verifiers/closed_completion_height/verify.cjs > actual.json` and `cmp verifiers/closed_completion_height/expected.json actual.json`. See the folder README for the all-parameter certificate and scope.

@@ -39,3 +39,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Smooth odd transitions and wave starts
 
 `verifiers/smooth_odd_transitions/smooth_replay.zip` checks the 15 odd 13-smooth transitions and two wave starts (3 and 43), with 308 exact Pell equations and an independent finite scan of 864,483 odd smooth inputs through 10^30. Completeness uses the classical Størmer lemma; see the package README.
+
+## Closed inverse-completion height
+
+`verifiers/closed_completion_height/verify.cjs` checks the 12 compulsory prefixes, the seven-root closed forest and the attaining 82-step affine witness for the explicit arithmetic progressions described in its README.
