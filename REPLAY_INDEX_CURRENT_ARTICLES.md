@@ -71,3 +71,7 @@ The Python checkers supplied for these claims are in `scripts/ledger_scripts.zip
 ## Good-word overlap and run-budget checks
 
 `verifiers/good_word_overlap/verify.cjs` verifies exact residue overlap and suffix congruences in 116 parameter cases, together with two finite paths and run-budget recurrence evaluations.
+
+## Exact detour mass and proper-core capacity
+
+`verifiers/detour_certificates/detour_replay.zip` verifies first-crossing word mass by two independent recurrences, nested ternary phase mass, proper-core capacity and exact rounding comparisons. No actual union density or convergence claim follows from the stopped-word mass alone.

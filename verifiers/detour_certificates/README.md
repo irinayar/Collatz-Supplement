@@ -1,0 +1,7 @@
+# Exact detour mass, proper-core capacity and rounding checks
+
+This standalone Python 3 standard-library verifier replaces the computations in `detour_limit_capacity.cs.txt`, `detour_limit_second.cs.txt` and `rounded_chain_check.cs.txt`. Extract `detour_replay.zip` to an empty directory, run `sha256sum -c SHA256SUMS.txt`, then `python verify_detour.py > actual.txt` and `cmp replay.txt actual.txt`. Run with assertions enabled. No external inputs are needed.
+
+For reverse words with length l and k odd letters, stop at the first strict crossing 2^(l+2s) < 3^k. The potential 3^k/4^(l+2s) splits exactly in fractions 1/4 and 3/4. At a crossing it dominates the word mass 3^(-k). Summing frontier potentials and the geometric root tail 1/(15*16^S) bounds every omitted word. The independent forward and backward count recurrences agree. At depth 1000 and S=16 the certified stopped-word mass lies in [0.044934604741053278819024, 0.044934604741053278983698]. This is a multiplicity-weighted mass, not the actual union or a global convergence density.
+
+The one-block phase union is computed by exact nested ternary classes, with a geometric tail. Proper-core capacities through depth 10 use exact inverse-run residue tests, weight 4^(j-L), and a geometric bound on omitted runs. Capacity can exceed one; it is not probability. The rounding checks verify arithmetic on the supplied constants, not the underlying enumeration of all head constants. Historical incorrect bounds are deliberately tested as negative controls.

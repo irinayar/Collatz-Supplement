@@ -40,3 +40,7 @@ From `verifiers/restricted_meeting_union/`, run `node verify.cjs > actual.json &
 ## Good-word overlap and run-budget checks
 
 From `verifiers/good_word_overlap/`, run `node verify.cjs > actual.txt && cmp expected.txt actual.txt`. The README specifies the finite parameter range and the scope of the recurrence evaluations.
+
+## Exact detour certificates
+
+Extract `verifiers/detour_certificates/detour_replay.zip`, verify its internal SHA256SUMS.txt, run `python verify_detour.py > actual.txt` and compare with `replay.txt`. See its README for scope.
