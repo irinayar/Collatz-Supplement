@@ -1,0 +1,2 @@
+﻿beta-bound holds for lengths n < 9.585724074571014e+19  (= 9.586e+19)
+states tested 127132 violations of v_j > v/2 - 2j/3: 0 ; violations of X/v_j < beta: 0

@@ -1,0 +1,24 @@
+﻿v = 10 mod 27 with (32v-23)/27 = 10 mod 27, v mod 729: [442]
+n=1: v0 = 23/5 mod 27^2 = 442 ; all 2 endpoints integral and = 10 mod 27: True
+n=2: v0 = 23/5 mod 27^3 = 15751 ; all 3 endpoints integral and = 10 mod 27: True
+n=3: v0 = 23/5 mod 27^4 = 212581 ; all 4 endpoints integral and = 10 mod 27: True
+n=4: v0 = 23/5 mod 27^5 = 2869786 ; all 5 endpoints integral and = 10 mod 27: True
+n=5: v0 = 23/5 mod 27^6 = 232452298 ; all 6 endpoints integral and = 10 mod 27: True
+n=6: v0 = 23/5 mod 27^7 = 8368282567 ; all 7 endpoints integral and = 10 mod 27: True
+run equivalence verified for n<=6: True
+closed form of F^n verified
+rho_x > 237/200 at x=M: True  float 1.1851851851851851
+gamma_E = avg(3/4, 9/16, 27/32) = 23/32 = 0.71875
+g(n) with gamma_E = 0.718750000000001, ratio 200/237, versus beta_231 = 0.633460684368135
+ n= 1 g=0.718750 >= beta
+ n= 2 g=0.662645 >= beta
+ n= 3 g=0.612379 < beta
+ n= 4 g=0.567269 < beta
+ n= 5 g=0.526717 < beta
+ n= 6 g=0.490197 < beta
+ n= 7 g=0.457252 < beta
+ n= 8 g=0.427477 < beta
+ n=12 g=0.333616 < beta
+ n=20 g=0.222472 < beta
+ n=30 g=0.152520 < beta
+g decreasing on 1..40: True ; smallest n with g(n)<beta: 3

@@ -1,0 +1,17 @@
+﻿fastx.exe : group 0 rows 48 tasks 113 done t=116.9s allrows 59800738
+At line:1 char:501
++ ... 31.txt"; $o=& "$w\export\bin\Release\net8.0\fastx.exe" "$w\run\input2 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (group 0 rows 48...llrows 59800738:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+group 1 rows 48 tasks 113 done t=147.0s allrows 88449810
+group 2 rows 48 tasks 113 done t=153.7s allrows 98954564
+group 3 rows 48 tasks 113 done t=155.1s allrows 102094713
+group 4 rows 48 tasks 112 done t=155.4s allrows 103881987
+group 5 rows 48 tasks 104 done t=155.5s allrows 104785794
+group 6 rows 48 tasks 88 done t=155.6s allrows 105207685
+group 7 rows 48 tasks 74 done t=155.7s allrows 105376931
+group 8 rows 48 tasks 49 done t=155.8s allrows 105432736
+group 9 rows 48 tasks 25 done t=155.8s allrows 105445855
+group 10 rows 33 tasks 7 done t=155.9s allrows 105447594

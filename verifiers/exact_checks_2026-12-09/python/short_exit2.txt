@@ -1,0 +1,4 @@
+﻿word-length pairs: 495
+exit 3 : single-exit passes 4 lengths [1, 2, 3, 4]  ; zero-cost single exit passes 12 lengths [1, 2, 3, 4, 5, 7]
+exit 4 : single-exit passes 8 lengths [1, 2, 3, 4]  ; zero-cost single exit passes 12 lengths [1, 2, 3, 4, 5, 7]
+monotonicity (larger valuations give larger heights) tested 20000 steps, violations 0

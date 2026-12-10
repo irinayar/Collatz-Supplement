@@ -1,0 +1,24 @@
+﻿word-length pairs: 495
+mode orig
+  exit >= 3 : passing pairs 18 max successors 3
+  exit >= 4 : passing pairs 102 max successors 5
+  exit >= 5 : passing pairs 283 max successors 7
+  exit >= 6 : passing pairs 473 max successors 8
+  exit >= 7 : passing pairs 495 max successors 7
+  exit >= 8 : passing pairs 495 max successors 6
+  exit >= 9 : passing pairs 495 max successors 6
+  exit >= 10 : passing pairs 495 max successors 6
+  exit >= 11 : passing pairs 495 max successors 6
+  exit >= 12 : passing pairs 495 max successors 6
+mode ext
+  exit >= 3 : passing pairs 495 max successors 6
+  exit >= 4 : passing pairs 495 max successors 7
+  exit >= 5 : passing pairs 495 max successors 9
+  exit >= 6 : passing pairs 495 max successors 10
+  exit >= 7 : passing pairs 495 max successors 7
+  exit >= 8 : passing pairs 495 max successors 6
+  exit >= 9 : passing pairs 495 max successors 6
+  exit >= 10 : passing pairs 495 max successors 6
+  exit >= 11 : passing pairs 495 max successors 6
+  exit >= 12 : passing pairs 495 max successors 6
+seconds 4.5

@@ -1,0 +1,14 @@
+﻿Amax 23 : admissible words 702 , principal (2, 2, 1) 0.71875 , best alternative (2, 2, 3) 0.5078125 , second (2, 2, 5) 0.455078125
+Amax 30 : admissible words 1500 , principal (2, 2, 1) 0.71875 , best alternative (2, 2, 3) 0.5078125 , second (2, 2, 5) 0.455078125
+word (2, 2, 1) limiting multiplier C3/27 = 32/27 limiting average 0.718750000
+word (2, 2, 3) limiting multiplier C3/27 = 128/27 limiting average 0.507812500
+word (2, 2, 5) limiting multiplier C3/27 = 512/27 limiting average 0.455078125
+word (2, 2, 7) limiting multiplier C3/27 = 2048/27 limiting average 0.441894531
+word (2, 2, 9) limiting multiplier C3/27 = 8192/27 limiting average 0.438598633
+word (2, 2, 11) limiting multiplier C3/27 = 32768/27 limiting average 0.437774658
+n=1: h=1.18519 m_n=0.79012 (m<1: True)  S bound = 2.7037  average over 4 states = 0.67593
+n=2: h=1.40466 m_n=0.93644 (m<1: True)  S bound = 4.7232  average over 7 states = 0.67474
+n=3: h=1.66479 m_n=1.10986 (m<1: False)  S bound = 7.1169  average over 10 states = 0.71169
+limit n=1: 2.7037037037037037  n=2 value: 4.7231743385829965
+reciprocal step inequality tested on 6567 reverse steps, violations: 0
+a>=2 gives u>w for w>=M: True

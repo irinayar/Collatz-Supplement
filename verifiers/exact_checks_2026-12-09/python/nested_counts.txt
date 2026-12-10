@@ -1,0 +1,8 @@
+﻿depth rows compared: 21  mismatches: 0 []
+length 52..55 counts: [(0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0), (0, 0, 0, 0)]
+T for 2M,4M,8M,16M: [1953495909, 5860487587, 13674471085, 29302437977]  claimed [1953495909, 5860487587, 13674471085, 29302437977]
+complement at b0 (16M): 42754994001 ; coefficient upper 0.633223902129277 (claimed 0.633223902129277)
+margin: 17061920.070160676
+low split: complement 66196944391 ; coefficient upper 0.631122091971936 (claimed 0.631122091971936) ; margin 168512962.51342985
+naive 50 x c31 at 16M: 46477225050  target (beta-alpha)-based b0 - E31/(beta-alpha): 31943322301.006363
+seconds 0.0

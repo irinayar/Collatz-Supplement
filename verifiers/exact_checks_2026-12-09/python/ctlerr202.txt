@@ -1,0 +1,17 @@
+﻿fastx.exe : CONTROL MODE: source residue modulus 2^3
+At line:1 char:623
++ ... tx.exe"; $o=& $x "$w\input202.txt" "$w\ctl202_m3.csv" 14 6 3 2>"$w\ct ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (CONTROL MODE: source residue modulus 2^3:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+group 0 rows 48 tasks 113 done t=27.5s allrows 12330760
+group 1 rows 48 tasks 113 done t=34.5s allrows 17576466
+group 2 rows 48 tasks 113 done t=36.1s allrows 19253901
+group 3 rows 48 tasks 110 done t=36.4s allrows 19678965
+group 4 rows 48 tasks 102 done t=36.5s allrows 19886494
+group 5 rows 48 tasks 86 done t=36.6s allrows 19972847
+group 6 rows 48 tasks 63 done t=36.7s allrows 20004693
+group 7 rows 48 tasks 43 done t=36.8s allrows 20013853
+group 8 rows 48 tasks 21 done t=36.9s allrows 20015811
+group 9 rows 15 tasks 6 done t=36.9s allrows 20016022

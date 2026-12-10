@@ -1,0 +1,14 @@
+﻿W1 (C,B,P) = (256, 373, 243)  m = 64/81  single avg 0.690740740740741  bracket>0: True  adjusted avg 0.626543209876543  <= 0.627: True
+W2 (C,B,P) = (8192, 15959, 6561)  m = 2048/2187  single avg 0.684113511659808  bracket>0: True  adjusted avg 0.497670896204847  <= 0.627: True
+J = 3.666666666667  D = J - .627 = 3.039666666667  eta = 1.250000000 (>0: True)
+allowed fraction vs K806: 0.00212545817572 ; vs floor: 0.00021015176891
+W1 tested occurrences so far 300 inequality violations 0  largest adjusted average seen 0.626543
+W2 tested occurrences so far 600 inequality violations 0  largest adjusted average seen 0.626543
+v8 = 2987017360755828687851  expected 2987017360755828687851: True (C,B,P) = (8192, 13877, 6561)
+eight-state average 0.635238647460938
+endpoint mod 3: 2  valuation-1 predecessor: 1991344907170552458567 < x: True
+general ninth bound (a9=2): 0.631398518880208  residue bound (a9=3): at actual x: 0.5980275472005209
+S8 coefficient 5.081909179687500 ; threshold v/x > 1.002806745764460
+ninth valuation-one would be below x iff v/x < 19683/16384 = 1.201354980469
+eight-state average at v >= 1.003 x: 0.633338631566239
+sole non-passing chain average 0.635238647460938 (> beta231: True)

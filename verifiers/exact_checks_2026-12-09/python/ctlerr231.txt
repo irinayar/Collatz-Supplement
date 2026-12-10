@@ -1,0 +1,18 @@
+﻿fastx.exe : CONTROL MODE: source residue modulus 2^19
+At line:1 char:581
++ ... tx.exe"; $o=& $x "$w\input231.txt" "$w\ctl231_m19.csv" 14 6 19 2>"$w\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (CONTROL MODE: s...ue modulus 2^19:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+group 0 rows 48 tasks 113 done t=132.4s allrows 59800738
+group 1 rows 48 tasks 113 done t=166.3s allrows 88449810
+group 2 rows 48 tasks 113 done t=173.8s allrows 98954564
+group 3 rows 48 tasks 113 done t=175.3s allrows 102094713
+group 4 rows 48 tasks 112 done t=175.7s allrows 103881987
+group 5 rows 48 tasks 104 done t=175.8s allrows 104785794
+group 6 rows 48 tasks 88 done t=175.9s allrows 105207685
+group 7 rows 48 tasks 74 done t=176.0s allrows 105376931
+group 8 rows 48 tasks 49 done t=176.1s allrows 105432736
+group 9 rows 48 tasks 25 done t=176.1s allrows 105445855
+group 10 rows 33 tasks 7 done t=176.2s allrows 105447594

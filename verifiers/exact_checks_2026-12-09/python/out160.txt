@@ -1,0 +1,7 @@
+﻿K 640 allrows 1382860 excluded 1382860 unknownrows 0 terminalrows 0 tests 1208205 retained 0
+retained row credit upper 0
+visited 183464818 leaves 24621723
+fastblocks 1765832 fastdrops 1208205
+crt_rows 4079374 crt_nodes 3862740 closed_candidates 40162110 skip_candidates 1603748
+perfirst rows/tests: 0:947454/819572 1:331374/293591 2:81390/73817 3:15169/14046 4:5548/5279 5:1562/1537 6:321/321 7:42/42
+wall 6.39 threads 14 split 6 peakMB 167

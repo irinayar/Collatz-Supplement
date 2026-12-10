@@ -1,0 +1,27 @@
+﻿compatible rows 468768 distinct sources 160057
+3 hits 468768 expected 468768.0
+4 hits 234414 expected 234384.0
+5 hits 118308 expected 117192.0
+6 hits 58664 expected 58596.0
+7 hits 29439 expected 29298.0
+8 hits 14755 expected 14649.0
+9 hits 7094 expected 7324.5
+10 hits 3637 expected 3662.25
+11 hits 1832 expected 1831.12
+12 hits 921 expected 915.56
+13 hits 451 expected 457.78
+14 hits 274 expected 228.89
+15 hits 118 expected 114.45
+16 hits 47 expected 57.22
+17 hits 41 expected 28.61
+18 hits 19 expected 14.31
+19 hits 13 expected 7.15
+20 hits 9 expected 3.58
+21 hits 7 expected 1.79
+22 hits 4 expected 0.89
+23 hits 4 expected 0.45
+24 hits 0 expected 0.22
+x mod 16 {1: 234414, 9: 234354}
+x mod 3 {0: 114440, 1: 347654, 2: 6674}
+x mod 9 {6: 6574, 3: 85810, 4: 250161, 0: 22056, 7: 91849, 1: 5644, 5: 4889, 2: 1399, 8: 386}
+target mod 3 2 mod 9 8 mod 16 1

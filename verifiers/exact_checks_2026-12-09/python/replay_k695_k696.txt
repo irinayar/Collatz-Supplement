@@ -1,0 +1,12 @@
+﻿K695: residues with an extra-count partner 120, refined subclasses 167, residues with all three 2 (reported 120, 167, 2)
+K696 depth 12: open 182, new descent 23, new meeting 1, open share 0.177734
+K696 depth 13: open 297, new descent 66, new meeting 1, open share 0.145020
+K696 depth 14: open 593, new descent 0, new meeting 1, open share 0.144775
+K696 depth 15: open 1049, new descent 136, new meeting 1, open share 0.128052
+K696 depth 16: open 1720, new descent 377, new meeting 1, open share 0.104980
+K696 depth 17: open 3439, new descent 0, new meeting 1, open share 0.104950
+K696 depth 18: open 6104, new descent 767, new meeting 7, open share 0.093140
+K696 depth 19: open 12194, new descent 0, new meeting 14, open share 0.093033
+K696 depth 20: open 22244, new descent 2116, new meeting 28, open share 0.084854
+K696 depth 21: open 38019, new descent 6433, new meeting 36, open share 0.072515
+K696 depth 22: open 75969, new descent 0, new meeting 69, open share 0.072450

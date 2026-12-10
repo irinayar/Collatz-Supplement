@@ -1,0 +1,7 @@
+﻿  length 50 done; seconds 0.0
+  length 75 done; seconds 0.0
+  length 100 done; seconds 0.0
+  length 125 done; seconds 0.1
+  length 150 done; seconds 0.1
+no anchors in [M,4M] for the other lengths 49..150
+seconds 0.1

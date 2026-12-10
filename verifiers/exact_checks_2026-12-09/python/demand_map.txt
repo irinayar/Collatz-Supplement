@@ -1,0 +1,48 @@
+﻿beta231 0.6334606843681344 floor 0.6276387913268889
+lower edge r0 = -a/d = 0.45561376341819
+x/M 1.0 r_231 1.0889923332507927 r_floor 1.0828199717452056
+x/M 1.05 r_231 1.0570863311461225 r_floor 1.0512416904679664
+x/M 1.1 r_231 1.0282406524376162 r_floor 1.0226907659793592
+x/M 1.1434 r_231 1.0053560279977682 r_floor 1.000038948387554
+x/M 1.15 r_231 1.0020351421991123 r_floor 0.9967517700658554
+x/M 1.25 r_231 0.9562163180330155 r_floor 0.95139604413961
+m, n_lo, n_floor (excluded by layer 290), n_231 (excluded now)
+1 1 2 2  never: 1  later: 0
+2 1 3 3  never: 2  later: 0
+3 2 4 4  never: 2  later: 0
+4 2 5 5  never: 3  later: 0
+5 3 6 6  never: 3  later: 0
+6 3 7 7  never: 4  later: 0
+7 4 8 8  never: 4  later: 0
+8 4 9 9  never: 5  later: 0
+9 5 10 10  never: 5  later: 0
+10 5 11 11  never: 6  later: 0
+11 6 12 12  never: 6  later: 0
+12 6 13 14  never: 7  later: 1
+13 6 15 15  never: 9  later: 0
+14 7 16 16  never: 9  later: 0
+15 7 17 17  never: 10  later: 0
+16 8 18 18  never: 10  later: 0
+17 8 19 19  never: 11  later: 0
+18 9 20 20  never: 11  later: 0
+19 9 21 21  never: 12  later: 0
+20 10 22 22  never: 12  later: 0
+21 10 23 23  never: 13  later: 0
+22 11 24 24  never: 13  later: 0
+23 11 25 26  never: 14  later: 1
+24 11 26 27  never: 15  later: 1
+50 23 55 55  never: 32  later: 0
+100 46 109 109  never: 63  later: 0
+1000 456 1083 1089  never: 627  later: 6
+10000 4557 10829 10890  never: 6272  later: 61
+layer needed (least k with c_k <= q), x = M
+(11, 12) q = 0.6352672821693653 layer 231
+(12, 13) q = 0.6281232526948021 layer 289
+(13, 14) q = 0.6220706303497997 layer None
+(13, 15) q = 0.694240435740969 layer 231
+(14, 15) q = 0.6168770593068486 layer None
+(14, 16) q = 0.683991801551456 layer 231
+(20, 22) q = 0.6438271750281362 layer 231
+(22, 24) q = 0.6352672821625602 layer 231
+(30, 33) q = 0.6438271750256176 layer 231
+(100, 108) q = 0.6249767678773057 layer None

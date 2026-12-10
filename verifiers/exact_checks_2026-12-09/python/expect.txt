@@ -1,0 +1,14 @@
+﻿layer 160 distinct-source rate per row at 2^19: 1.34e-07  -> at 2^24: 4.18e-09
+layer 202 distinct-source rate per row at 2^19: 1.22e-07  -> at 2^24: 3.81e-09
+layer 231 distinct-source rate per row at 2^19: 9.48e-08  -> at 2^24: 2.96e-09
+sum rows 202..231 = 1561743644
+expected distinct surviving sources over layers 202..231: 5.10 ; P(none) = 0.0061
+row growth per layer 215->231: 1.0590
+layer 232 rows 1.12e+08 expected per layer 0.33 cumulative from 232 0.3 P(no survivor through k) 0.718
+layer 235 rows 1.33e+08 expected per layer 0.39 cumulative from 232 1.4 P(no survivor through k) 0.236
+layer 240 rows 1.77e+08 expected per layer 0.52 cumulative from 232 3.8 P(no survivor through k) 0.0226
+layer 250 rows 3.14e+08 expected per layer 0.93 cumulative from 232 11.1 P(no survivor through k) 1.57e-05
+layer 260 rows 5.56e+08 expected per layer 1.65 cumulative from 232 24.0 P(no survivor through k) 3.88e-11
+layer 270 rows 9.87e+08 expected per layer 2.93 cumulative from 232 46.9 P(no survivor through k) 4.37e-21
+layer 280 rows 1.75e+09 expected per layer 5.19 cumulative from 232 87.5 P(no survivor through k) 9.71e-39
+layer 290 rows 3.11e+09 expected per layer 9.21 cumulative from 232 159.7 P(no survivor through k) 4.61e-70

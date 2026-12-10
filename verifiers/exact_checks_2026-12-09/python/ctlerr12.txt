@@ -1,0 +1,15 @@
+﻿fastx.exe : CONTROL MODE: source residue modulus 2^12
+At line:1 char:481
++ ...  3,12){ $o2=& "$w\export\bin\Release\net8.0\fastx.exe" "$w\run\input1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (CONTROL MODE: s...ue modulus 2^12:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+group 0 rows 48 tasks 113 done t=4.0s allrows 947454
+group 1 rows 48 tasks 111 done t=4.6s allrows 1278828
+group 2 rows 48 tasks 103 done t=4.8s allrows 1360218
+group 3 rows 48 tasks 89 done t=4.9s allrows 1375387
+group 4 rows 48 tasks 70 done t=5.0s allrows 1380935
+group 5 rows 48 tasks 47 done t=5.1s allrows 1382497
+group 6 rows 48 tasks 22 done t=5.2s allrows 1382818
+group 7 rows 24 tasks 7 done t=5.2s allrows 1382860

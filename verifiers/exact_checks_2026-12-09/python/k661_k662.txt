@@ -1,0 +1,11 @@
+﻿K661 passing (r,A) pairs among A in [r, 2r+10]: []
+K661: for every r<=20 the admissible window [Amin, Amax] of the exponent A is empty: True
+K662 with L = 101 , U = 105
+ r 5 a 8 excluded: False
+ r 22 a 35 excluded: False
+ r 34 a 54 excluded: False
+ r 39 a 62 excluded: True
+ r 44 a 70 excluded: True
+ r 51 a 81 excluded: False
+ r 56 a 89 excluded: True
+ r 61 a 97 excluded: True

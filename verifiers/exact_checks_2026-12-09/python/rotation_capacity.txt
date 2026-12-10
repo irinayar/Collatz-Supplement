@@ -1,0 +1,15 @@
+﻿length 38 words 39 anchors 103598 positive 21371 sum of weights 59719071104089090843
+length 39 words 40 anchors 35419 positive 7349 sum of weights 21059031442198764200
+length 40 words 41 anchors 12104 positive 2502 sum of weights 7373123291076180445
+length 41 words 42 anchors 4133 positive 863 sum of weights 2581653470481551578
+length 42 words 43 anchors 1409 positive 294 sum of weights 906436306381267092
+length 43 words 44 anchors 480 positive 101 sum of weights 311096570932114646
+length 44 words 45 anchors 166 positive 36 sum of weights 126083534863489519
+length 45 words 46 anchors 55 positive 13 sum of weights 51475612415557548
+length 46 words 47 anchors 17 positive 4 sum of weights 17246186365152783
+length 47 words 48 anchors 5 positive 2 sum of weights 8958227889511108
+length 48 words 49 anchors 1 positive 1 sum of weights 4509699694017508
+length 49 words 50 anchors 0 positive 0 sum of weights 0
+length 50 words 51 anchors 0 positive 0 sum of weights 0
+distinct positive anchors across lengths: 21437  exact sum of max weights: 60700554978402235730  = 60700.554978402236884
+seconds 10.0
