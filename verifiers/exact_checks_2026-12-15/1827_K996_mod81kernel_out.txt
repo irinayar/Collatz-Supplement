@@ -1,0 +1,5 @@
+recurrence built in 9.1s
+mass checks ok: 26 of 32
+projection checks ok: 22 of 22
+period-81 checks: 37584 ok of 37584 (expected 37584), fails=0
+total elapsed 9.1s

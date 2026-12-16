@@ -1,0 +1,21 @@
+total words: 125970
+pinned class word counts (direct): {565: 1, 1654: 2, 2023: 1, 4345: 2, 4489: 1, 6154: 2} sum= 9
+
+mod-9 bins: [(1, 6471), (2, 11560), (4, 19778), (5, 34178), (7, 21367), (8, 32616)]
+sum: 125970
+2^20 mod9= 4 inv= 7
+pinned F=...7 mod9 -> U mod9 target: 1  count: 6471
+
+mod-27 bins (restricted to the mod-9 target residue), total 6471 : [(1, 1961), (10, 3116), (19, 1394)]
+mod27 residues present: [1, 10, 19] each count: [1961, 3116, 1394]
+
+565 {'mod9': {1}, 'mod27': {19}, 'mod81': {19}, 'mod243': {19}, 'mod729': {262}}
+1654 {'mod9': {1}, 'mod27': {1}, 'mod81': {1}, 'mod243': {1}, 'mod729': {487}}
+2023 {'mod9': {1}, 'mod27': {19}, 'mod81': {19}, 'mod243': {19}, 'mod729': {262}}
+4345 {'mod9': {1}, 'mod27': {19}, 'mod81': {73}, 'mod243': {73}, 'mod729': {73}}
+4489 {'mod9': {1}, 'mod27': {1}, 'mod81': {1}, 'mod243': {163}, 'mod729': {163}}
+6154 {'mod9': {1}, 'mod27': {19}, 'mod81': {19}, 'mod243': {19}, 'mod729': {19}}
+pinned mod27 residues: {1, 19}
+
+mod-81 bins restricted to pinned-lifting mod27 residues, total 3355 : [(1, 412), (19, 435), (28, 652), (46, 547), (55, 897), (73, 412)]
+pinned mod81 residues: {73, 1, 19} counts: {73: 412, 1: 412, 19: 435} sum: 1259

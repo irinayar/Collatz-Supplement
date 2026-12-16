@@ -1,0 +1,10 @@
+q=  11 m=7: exact=79 plain=44 digit0=49
+q=  19 m=5: exact=105 plain=59 digit0=68
+q=  29 m=5: exact=193 plain=89 digit0=104
+q=  37 m=4: exact=210 plain=99 digit0=118
+q= 107 m=2: exact=409 plain=214 digit0=266
+
+Full sweep over all 54 (q,m) pairs with m>=2:
+total pairs m>=2: 54
+improve (digit0 > plain): 48
+not improved: [(3, 2, 6, 6), (3, 3, 8, 8), (3, 5, 11, 11), (3, 6, 13, 13), (3, 9, 18, 18), (3, 12, 23, 23)]

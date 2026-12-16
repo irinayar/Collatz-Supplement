@@ -36,3 +36,11 @@ It proves that a finite check at the base values certifies a meeting family `T^k
 ## Audit of 9 December 2026
 
 A clean rebuild of all twelve modules and an axiom check of every declaration (521 declarations; no `sorryAx`, only `propext`, `Classical.choice`, `Quot.sound`) are recorded in `AUDIT_2026-12-09.md`.
+
+## CollatzCarrySeparation.lean (added 15 December 2026)
+
+A self-contained module using core Lean 4.35.0 only (no Mathlib); check it with `lean CollatzCarrySeparation.lean` (a few seconds). No `sorry`, no `native_decide`, no added axioms; the `#print axioms` lines at the end show at most `propext`, `Classical.choice`, `Quot.sound`.
+
+For the least-significant-bit carry recursion computing the shortcut Collatz map `T` on `{0,...,2^L-1}` (state `(gamma, A)`, `gamma` the running value and `A` the odd-step count), it proves the carry transition matches the two-branch formula exactly (`step_explicit`); that the invariant `gamma < 3^A` propagates at every depth (`reachable_valid`); and, as the main result, that two colliding states always use the *same* bit (`cross_bit_ne`, `reachable_cross_bit_ne`): a bit-zero child and a bit-one child can never coincide, for any pair of valid states, not only a finite checked range. A corollary (`recover_bit`) is that a non-initial reachable state determines its own last input bit.
+
+This closes, unconditionally and by machine-checked proof, a gap that two independent Collatz research notes of the same day (archived privately) had each closed only by a separate argument -- one a direct size-bound induction, the other a numerical check to a finite depth. The three are independent and agree. It does not certify the census, growth-constant, or multiplicity results built on top of this fact; those remain as reported in the private research record, not here.

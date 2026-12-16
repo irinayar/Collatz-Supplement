@@ -1,0 +1,29 @@
+total words: 125970
+
+2^20 mod 2187 = 1003
+565 {'mod2187': {262}}
+1654 {'mod2187': {1216}}
+2023 {'mod2187': {1720}}
+4345 {'mod2187': {1531}}
+4489 {'mod2187': {1621}}
+6154 {'mod2187': {748}}
+pinned U mod 2187 residues: [262, 748, 1216, 1531, 1621, 1720]
+
+mod-2187 table (restricted to residues lifting the mod-729 targets), direct full enumeration:
+  v=   19  words=14
+  v=   73  words=12
+  v=  163  words=14
+  v=  262  words=8  <-- pinned
+  v=  487  words=11
+  v=  748  words=9  <-- pinned
+  v=  802  words=12
+  v=  892  words=12
+  v=  991  words=12
+  v= 1216  words=10  <-- pinned
+  v= 1477  words=17
+  v= 1531  words=7  <-- pinned
+  v= 1621  words=9  <-- pinned
+  v= 1720  words=5  <-- pinned
+  v= 1945  words=13
+  total words in these bins: 165
+  target bins: [(262, 8), (748, 9), (1216, 10), (1531, 7), (1621, 9), (1720, 5)] sum= 48

@@ -1,0 +1,2 @@
+﻿m=10 K=25: units=39366 reached=39366 single-lift=0 zero-lift=0  time=15.1s
+  L(10)=25=j*_10 (no singly-lifted classes at the covering depth)

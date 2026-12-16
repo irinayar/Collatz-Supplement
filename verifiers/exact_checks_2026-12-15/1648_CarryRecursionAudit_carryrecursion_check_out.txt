@@ -1,0 +1,27 @@
+Item 1: checked L=1..14, total input-L pairs = 32766, mismatches = 0
+
+Item 2 spot check: max gamma_L and 3^L-1
+L=2: max gamma_L=8, 3^L-1=8, match=True, argmax=3, expected argmax=3, distinct count=4
+L=4: max gamma_L=80, 3^L-1=80, match=True, argmax=15, expected argmax=15, distinct count=10
+L=6: max gamma_L=728, 3^L-1=728, match=True, argmax=63, expected argmax=63, distinct count=28
+L=8: max gamma_L=6560, 3^L-1=6560, match=True, argmax=255, expected argmax=255, distinct count=88
+L=10: max gamma_L=59048, 3^L-1=59048, match=True, argmax=1023, expected argmax=1023, distinct count=295
+L=12: max gamma_L=531440, 3^L-1=531440, match=True, argmax=4095, expected argmax=4095, distinct count=1024
+L=14: max gamma_L=4782968, 3^L-1=4782968, match=True, argmax=16383, expected argmax=16383, distinct count=3626
+J=2: largest correct L = 4 (predicted 2)
+J=3: largest correct L = 5 (predicted 3)
+J=4: largest correct L = 6 (predicted 4)
+J=5: largest correct L = 7 (predicted 5)
+J=6: largest correct L = 8 (predicted 6)
+J=7: largest correct L = 9 (predicted 7)
+J=8: largest correct L = 10 (predicted 8)
+J=9: largest correct L = 11 (predicted 9)
+J=10: largest correct L = 12 (predicted 10)
+J=11: largest correct L = 13 (predicted 11)
+J=12: largest correct L = 14 (predicted 12)
+J=13: largest correct L = 15 (predicted 13)
+J=14: largest correct L = 16 (predicted 14)
+
+All J results: {2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 7: 9, 8: 10, 9: 11, 10: 12, 11: 13, 12: 14, 13: 15, 14: 16}
+
+J=6,L=7: wrong for 0 of 128 inputs (expected 46), first wrong n=None (expected 1), first wrong k=None (expected 6)

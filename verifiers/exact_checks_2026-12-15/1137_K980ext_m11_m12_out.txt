@@ -1,0 +1,2 @@
+m=11: words processed: 13037895 elapsed: 37.45 s, units not reached: 0, singly lifted units: 0
+m=12: words processed: 51895935 elapsed: 173.63 s, units not reached: 0, singly lifted units: 0

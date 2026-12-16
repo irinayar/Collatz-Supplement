@@ -1,0 +1,6 @@
+recurrence built in 0.08765411376953125 s
+checked 153 (m,L) pairs, mismatches: 0
+L=8 m=8 total=1 occupied=1
+L=9 m=8 total=9 occupied=9
+L=10 m=8 total=45 occupied=37
+L=11 m=8 total=165 occupied=121

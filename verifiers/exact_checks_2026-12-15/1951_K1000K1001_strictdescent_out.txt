@@ -1,0 +1,3 @@
+total checks 335 violations 0
+plateau examples (D_L = everything for consecutive L), first 5: [(3, 1, 1, 2), (3, 2, 1, 6), (3, 2, 2, 6), (3, 4, 1, 54), (3, 4, 2, 54)] total 100
+elapsed 0.06s

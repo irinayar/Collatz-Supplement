@@ -1,0 +1,11 @@
+565 Vc= 262 rc= 262 tc= 0
+1654 Vc= 3403 rc= 1216 tc= 1
+2023 Vc= 6094 rc= 1720 tc= 2
+4345 Vc= 5905 rc= 1531 tc= 2
+4489 Vc= 5995 rc= 1621 tc= 2
+6154 Vc= 2935 rc= 748 tc= 1
+total words: 125970
+
+ground truth counts (direct F_w(0) mod 6561): {565: 1, 1654: 2, 2023: 1, 4345: 2, 4489: 1, 6154: 2} sum= 9
+formula-predicted counts: {565: 1, 1654: 2, 2023: 1, 4345: 2, 4489: 1, 6154: 2} sum= 9
+match: True

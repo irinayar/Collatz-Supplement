@@ -1,0 +1,18 @@
+q=   3 M=12 L_q(M)=   29  threshold m>=15  settled_at_M+1=True
+q=   5 M=11 L_q(M)=   46  threshold m>=12  settled_at_M+1=False
+q=  11 M=7 L_q(M)=   79  threshold m>=8  settled_at_M+1=False
+q=  13 M=6 L_q(M)=   87  threshold m>=8  settled_at_M+1=True
+q=  19 M=5 L_q(M)=  105  threshold m>=6  settled_at_M+1=False
+q=  29 M=5 L_q(M)=  193  threshold m>=7  settled_at_M+1=True
+q=  37 M=4 L_q(M)=  210  threshold m>=6  settled_at_M+1=True
+q=  53 M=3 L_q(M)=  213  threshold m>=5  settled_at_M+1=True
+q=  59 M=3 L_q(M)=  282  threshold m>=5  settled_at_M+1=True
+q=  61 M=3 L_q(M)=  276  threshold m>=5  settled_at_M+1=True
+q=  67 M=3 L_q(M)=  301  threshold m>=5  settled_at_M+1=True
+q=  83 M=2 L_q(M)=  251  threshold m>=4  settled_at_M+1=True
+q= 101 M=2 L_q(M)=  311  threshold m>=4  settled_at_M+1=True
+q= 107 M=2 L_q(M)=  409  threshold m>=4  settled_at_M+1=True
+
+settled: [3, 13, 29, 37, 53, 59, 61, 67, 83, 101, 107] count 11
+live: [(5, 12, 46, 4), (11, 8, 79, 10), (19, 6, 105, 18)] count 3
+global smallest Delta_q(m): 2

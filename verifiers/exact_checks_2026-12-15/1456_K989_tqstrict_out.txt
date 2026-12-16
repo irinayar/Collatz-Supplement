@@ -1,0 +1,21 @@
+Strict monotonicity check (Delta_q(m)>=1) over all known data:
+strict monotonicity holds (Delta>=1) for all known data: True
+
+Refined live-case check: need L_q(M)+1 <= L_q(M+1) <= (q-1)(M+1)-1 nonempty
+q=   3 M=12 L_q(M)=   29  need L_q(M+1) in [30,25]  EMPTY->settled
+q=   5 M=11 L_q(M)=   46  need L_q(M+1) in [47,47]  nonempty->LIVE
+q=  11 M=7 L_q(M)=   79  need L_q(M+1) in [80,79]  EMPTY->settled
+q=  13 M=6 L_q(M)=   87  need L_q(M+1) in [88,83]  EMPTY->settled
+q=  19 M=5 L_q(M)=  105  need L_q(M+1) in [106,107]  nonempty->LIVE
+q=  29 M=5 L_q(M)=  193  need L_q(M+1) in [194,167]  EMPTY->settled
+q=  37 M=4 L_q(M)=  210  need L_q(M+1) in [211,179]  EMPTY->settled
+q=  53 M=3 L_q(M)=  213  need L_q(M+1) in [214,207]  EMPTY->settled
+q=  59 M=3 L_q(M)=  282  need L_q(M+1) in [283,231]  EMPTY->settled
+q=  61 M=3 L_q(M)=  276  need L_q(M+1) in [277,239]  EMPTY->settled
+q=  67 M=3 L_q(M)=  301  need L_q(M+1) in [302,263]  EMPTY->settled
+q=  83 M=2 L_q(M)=  251  need L_q(M+1) in [252,245]  EMPTY->settled
+q= 101 M=2 L_q(M)=  311  need L_q(M+1) in [312,299]  EMPTY->settled
+q= 107 M=2 L_q(M)=  409  need L_q(M+1) in [410,317]  EMPTY->settled
+
+settled: [3, 11, 13, 29, 37, 53, 59, 61, 67, 83, 101, 107] 12
+live: [(5, 12, 47, 47), (19, 6, 106, 107)] 2

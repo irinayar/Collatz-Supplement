@@ -1,0 +1,5 @@
+E15 subset E16 (direct, no doubling): True
+constructed children match brute-force S16: True
+max multiplicity: 2
+|S15|= 10218 |S16|= 19275 2|S15|-|S16|= 1161 pairs(M_L)= 1161 triples= 0
+elapsed 0.1872727870941162

@@ -1,0 +1,26 @@
+t=1 done, elapsed 10.2s
+t=2 done, elapsed 18.2s
+t=3 done, elapsed 26.5s
+t=4 done, elapsed 34.8s
+t=5 done, elapsed 44.4s
+t=6 done, elapsed 53.3s
+t=7 done, elapsed 62.0s
+t=8 done, elapsed 70.3s
+t=9 done, elapsed 79.6s
+have 10 snapshots (t=0.. 9 )
+m=1: top difference check OK (expected Q^m/phi=2187)
+m=2: top difference check OK (expected Q^m/phi=3188646)
+m=3: top difference check OK (expected Q^m/phi=4649045868)
+m=4: top difference check OK (expected Q^m/phi=6778308875544)
+m=5: top difference check OK (expected Q^m/phi=9882774340543152)
+m=6: top difference check OK (expected Q^m/phi=14409084988511915616)
+m=7: top difference check OK (expected Q^m/phi=21008445913250372968128)
+m=8: top difference check OK (expected Q^m/phi=30630314141519043787530624)
+m=1: Delta^(m+1)=0 check OK
+m=2: Delta^(m+1)=0 check OK
+m=3: Delta^(m+1)=0 check OK
+m=4: Delta^(m+1)=0 check OK
+m=5: Delta^(m+1)=0 check OK
+m=6: Delta^(m+1)=0 check OK
+m=7: Delta^(m+1)=0 check OK
+m=8: Delta^(m+1)=0 check OK

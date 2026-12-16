@@ -1,0 +1,42 @@
+total words: 125970
+
+Pinned class -> U mod243, U mod729 (direct enumeration, all matching words):
+565 -> count: 1 entries: [(19, 262)]
+1654 -> count: 2 entries: [(1, 487), (1, 487)]
+2023 -> count: 1 entries: [(19, 262)]
+4345 -> count: 2 entries: [(73, 73), (73, 73)]
+4489 -> count: 1 entries: [(163, 163)]
+6154 -> count: 2 entries: [(19, 19), (19, 19)]
+
+mod-243 table (restricted to residues lifting 1,19,73 mod 81), direct full enumeration:
+  v=   1  words=140
+  v=  19  words=106
+  v=  73  words=122
+  v=  82  words=154
+  v= 100  words=178
+  v= 154  words=158
+  v= 163  words=118
+  v= 181  words=151
+  v= 235  words=132
+  total words in these bins: 1259
+  target bins (1,19,73,163): [(1, 140), (19, 106), (73, 122), (163, 118)] sum= 486
+
+mod-729 table (restricted to residues lifting 1,19,73,163 mod 243), direct full enumeration:
+  v=   1  words=59
+  v=  19  words=40
+  v=  73  words=31
+  v= 163  words=35
+  v= 244  words=47
+  v= 262  words=25
+  v= 316  words=49
+  v= 406  words=46
+  v= 487  words=34
+  v= 505  words=41
+  v= 559  words=42
+  v= 649  words=37
+  total words in these bins: 486
+  target bins (19,73,163,262,487): [(19, 40), (73, 31), (163, 35), (262, 25), (487, 34)] sum= 165
+
+2^20 mod 243 = 31  inverse mod243 = 196
+2^20 mod 729 = 274
+2^20 mod 6561 = 5377

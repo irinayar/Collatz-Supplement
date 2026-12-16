@@ -1,0 +1,14 @@
+num states: 46 num valuations: 45
+source matches a state: True at index 38
+M = 2392312122059207475200
+X = 2990390152574009344000
+x in [M,X]? True
+all transitions valid: True
+all states distinct: True
+label counts: Counter({'low': 43, 'high': 3})
+labels: HLLLLLLLLLLLLLLLLLLLLLHLLLLLLLLLLLLLLLLLLLLLHL
+num states total: 46
+sum over all states except last ( 45 terms): 3.726492924001883
+sum over ALL 46 states: 3.633428470876883
+sum over interior ( 44 terms): 3.926754189645126
+reported excess_lower_Q: 3926754172 -> /1e9 = 3.926754172

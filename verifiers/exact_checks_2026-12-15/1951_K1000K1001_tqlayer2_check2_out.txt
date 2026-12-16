@@ -1,0 +1,5 @@
+q=347: Lq=1325 (expected 1325) OK
+q=349: Lq=1188 (expected 1188) OK
+q=373: Lq=1121 (expected 1121) OK
+q=389: Lq=1402 (expected 1402) OK
+elapsed 378.2s

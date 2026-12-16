@@ -1,0 +1,17 @@
+Checking ord_{q^(j+1)}(2) == q^j * (q-1) for j=0..4, all 14 admissible primes:
+3 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+5 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+11 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+13 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+19 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+29 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+37 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+53 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+59 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+61 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+67 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+83 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+101 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+107 ['j=0:OK', 'j=1:OK', 'j=2:OK', 'j=3:OK', 'j=4:OK']
+
+ALL OK: True

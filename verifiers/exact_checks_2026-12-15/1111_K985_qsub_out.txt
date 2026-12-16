@@ -1,0 +1,6 @@
+total pairs (ordered, m,m' both counted): 194
+violations: 0
+strict (lhs<rhs) count: 194 of 194
+tightest (slack,q,m,mp,lhs,rhs): (1, 3, 1, 1, 7, 8)
+L_q(1)=2(q-1) failures: []
+counting bound failures: []
