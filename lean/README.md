@@ -1,4 +1,4 @@
-# Lean 4 formalization of the Collatz lemmas (11 modules)
+# Lean 4 formalization of the Collatz lemmas (15 modules)
 
 Lean 4.35.0 with Mathlib (specific imports only; `import Mathlib.Tactic` is too slow for these checks). Every module compiles with exit code 0, no `sorry`,
 and every theorem depends only on `propext`, `Classical.choice`, `Quot.sound` (some on fewer; `#print axioms` lines are at the end of the files).
@@ -52,3 +52,11 @@ A self-contained module using core Lean 4.35.0 only (no Mathlib); check it with 
 For a carry's arrival-time function `alpha_gamma : A -> length`, the realising-`A` set `{A >= A_min : alpha_gamma(A) <= L}` being an initial segment of `[A_min, infinity)` at *every* length `L` is equivalent to `alpha_gamma` being non-decreasing on `[A_min, infinity)`. The module states and proves this abstractly, for any `f : Nat -> Int` and lower bound `A_min` (`sublevel_iff_mono`; nothing in the two-line proof uses Collatz structure), isolates the easy direction separately (`mono_imp_sublevel`), and draws the "lower end is always attained" fact as an immediate corollary of monotonicity alone (`mono_attains_lower_end`). A worked instance (`alpha2_mono`) checks that the closed form `alpha_2(A) = 2A - 1` for the carry value 2 is itself monotone, so both other facts hold for that carry with no case analysis.
 
 It formalizes the general equivalence and its corollaries only; it does not certify that any particular carry's arrival time is monotone (checked exhaustively in the private research record for the carries examined there, not here) beyond the one worked instance `alpha_2`.
+
+## CollatzThirdLayerBound.lean (added 22 December 2026)
+
+A self-contained module using core Lean 4.37.1 only (no Mathlib); check it with `lean CollatzThirdLayerBound.lean` (a few seconds). No `sorry`, no `native_decide`, no added axioms; `#print axioms third_layer_bound` shows only `propext`, `Classical.choice`, `Quot.sound`.
+
+For the `m = 3` layer of the `T_q`-covering problem's own covering recursion, this formalizes the final chaining step of the first *proved* (not computed or empirical) bound on `a_cov` in that thread: given a per-top-exponent word-count guarantee (`words a >= a - 2` for every top exponent `a` not equal to the top-level waste `a0`), cumulative covering words reach `2` (i.e. `a_cov` is attained) by top exponent `4` whenever `a0 != 4`, and in every case by top exponent `5` (`third_layer_bound`). The guarantee hypothesis itself -- that an affine function over `ZMod q` with nonzero slope has a unique zero, so at most one of `a - 1` candidate offsets is wasted -- is checked directly from the bare formula in the private research record, not reproved here, since it needs `ZMod`/field machinery this module avoids by staying core-Lean-only.
+
+It formalizes the final counting argument only; it does not certify the guarantee hypothesis itself, nor any of the `qm3.py`-recursion-specific bookkeeping (the exact range of valid offsets, the origin of the affine formula) that the private research record's own computation relies on.
