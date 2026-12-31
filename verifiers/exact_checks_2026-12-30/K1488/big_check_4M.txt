@@ -1,0 +1,58 @@
+{
+ "qmax": 4000000,
+ "admissible": 105984,
+ "table": [
+  {
+   "range": [
+    5,
+    20000
+   ],
+   "admissible": 839,
+   "half": 419,
+   "low": 420,
+   "wrapped": 222,
+   "izero": [
+    29,
+    37
+   ],
+   "failures": []
+  },
+  {
+   "range": [
+    20000,
+    200000
+   ],
+   "admissible": 5867,
+   "half": 2907,
+   "low": 2960,
+   "wrapped": 1483,
+   "izero": [],
+   "failures": []
+  },
+  {
+   "range": [
+    200000,
+    1000000
+   ],
+   "admissible": 22634,
+   "half": 11509,
+   "low": 11125,
+   "wrapped": 5579,
+   "izero": [],
+   "failures": []
+  },
+  {
+   "range": [
+    1000000,
+    4000000
+   ],
+   "admissible": 76644,
+   "half": 38333,
+   "low": 38311,
+   "wrapped": 19190,
+   "izero": [],
+   "failures": []
+  }
+ ],
+ "time": 54.1
+}

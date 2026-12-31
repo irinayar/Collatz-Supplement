@@ -1,0 +1,14 @@
+PASS U has 71 gaps of sum 121 | (71, 121)
+PASS 2^121+2^56+3K = 4503*3^72 | 101445383150861102376516185880101202423
+PASS lhs decimal as printed
+PASS W_p sends w to z=2^55 3^(L-71) q - 4503 (symbolic in q, 72<=L<=89, 67<=p<=74)
+PASS return L=85 c=1 p=67: q, both forward walks, gains (20,22), F(w)=654 n(w)=324
+PASS return L=85 c=7 p=67: q, both forward walks, gains (20,22), F(w)=671 n(w)=336
+PASS return L=86 c=1 p=67: q, both forward walks, gains (21,22), F(w)=838 n(w)=439
+PASS return L=86 c=7 p=67: q, both forward walks, gains (21,22), F(w)=728 n(w)=370
+PASS z = 1 mod 4 for 71<=L<=88; z = 2 mod 3 at L=71, 0 mod 3 for L>=72 (both classes)
+PASS at L=70, 3 does not divide q (z not integral) | [(70, 1, 'q mod 3 = 2'), (70, 7, 'q mod 3 = 2')]
+PASS gain margin 87-L: positive for L<=86, tie at 87, loss at 88
+PASS next admissible m after 12274 is 12418 (m = 34 mod 144); 9m-2 < 2^17 for m < 14564 | [12418, 12562, 12706]
+PASS 12274 admissible itself (= 34 mod 144)
+13 PASS 0 FAIL (0.1 s)

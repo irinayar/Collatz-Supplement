@@ -1,0 +1,20 @@
+PASS offset lemma: forward words = S-map first-hit criterion, r<=17, with least j 488
+PASS offset counts r=0..17 equal source [1, 0, 1, 0, 1, 1, 2, 2, 5, 7, 10, 14, 22, 36, 54, 70, 105, 158]
+PASS offset counts <= 2^r/3 for r>=1 
+PASS d_h for h=0..9 = 1,2,4,6,7,9,11,12,14,16 
+PASS finite-union table h=0..9 equals source (words, new residues, uncovered, max length) (9, 16, 105464, 31973, Fraction(22391275, 43046721), 30)
+PASS every offset with r<=9 needs meeting time j<=5 5
+PASS reverse budgets 4,8,10,16,20 give 5/9,44/81,392/729,10367/19683,30844/59049 [Fraction(5, 9), Fraction(44, 81), Fraction(392, 729), Fraction(10367, 19683), Fraction(30844, 59049)]
+PASS least reverse length at h=10 is 10+d_10 = 28 > 20 
+PASS frontier counts after the tenth D (d=0..15) equal source [20, 40, 99, 267, 624, 1365, 2698, 4857, 8338, 13146, 19825, 27308, 31973, 38316, 31973, 31973]
+PASS 80-row charge leaves > 0.51429084 0.5142908421775629
+PASS 600-row charge leaves > 0.51429116 0.5142911601136303
+PASS upper bound 22391275/43046721 < 0.52017 0.5201621512588612
+PASS covered fraction 20655446/43046721 = 1 - upper 
+PASS W(h,d) = W(h+1,d) + W(h,d+1) and W = 3^-d (3^d/2^(h+d))^2 
+PASS W dominates the crossed cylinder: W(h,d)>=3^-d when 2^(h+d)<3^d 
+PASS omitted offsets r>17: sum (2^r/3) W(r,0) = sum (2^r/3) 4^-r = 1/(3*2^17) (partial sums below it) 
+PASS 3^63 < 2^100 
+PASS 8^1000 < 2^951 5^630 3^370 
+PASS (8/5)(5/3)^0.37 < 2^0.951 0.9507491749541341
+SUMMARY 19 PASS 0 FAIL

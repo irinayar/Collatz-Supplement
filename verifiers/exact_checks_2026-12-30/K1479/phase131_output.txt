@@ -1,0 +1,8 @@
+PASS table for f=2,3,4 exact on r<=16, s<=16 (816 cases, two lifts each) (816, [])
+PASS long runs s=4f+8,4f+9 (f=3..10, r=1..6): common iff r=1 (96 cases) (96, [])
+PASS r=1: common for f=5..9, s<=12; none for f=2, 1<=s<=12 
+PASS realisation for the ten source suffixes: integral paths, classes 1 and 7, pair digits (1,4), w returns to 1 [('11112121', (6, 1, 7, 16))]
+PASS i, p, H_1, H_7 equal the source table in all ten rows 10
+PASS congruence 9m=2+(-1)^(s+1)2^(s+3) mod 2^(s+5), m=7 mod 9 on further realised f=2, r=1 words (N>=6) 6
+PASS w_0 in (1/3,1/2) for d>=2, (7/9)^3<1/2, and w_a<=(7/9)2^(u-1)w_(a-1) for w_(a-1)>=3 
+SUMMARY 7 PASS 0 FAIL

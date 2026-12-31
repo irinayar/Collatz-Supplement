@@ -1,0 +1,9 @@
+outcomes keyed by (kind, D-H, x[, d]):
+   ('lastgap', -1, 7) 1
+   ('lastgap', 0, 5) 166
+   ('lastgap', 0, 7) 1
+   ('ok', 0, 5, 1) 201
+first examples:
+   ('ok', 0, 5, 1) {'m': 64996, 'L': 107, 'x': 5, 'l': 57, 'H': 105, 'd': 1, 'K': 86, 'y': 7, 'Delta': 19, 'margin': 22}
+violations 0 []
+29.4 s

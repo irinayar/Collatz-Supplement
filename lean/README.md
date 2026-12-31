@@ -60,3 +60,11 @@ A self-contained module using core Lean 4.37.1 only (no Mathlib); check it with 
 For the `m = 3` layer of the `T_q`-covering problem's own covering recursion, this formalizes the final chaining step of the first *proved* (not computed or empirical) bound on `a_cov` in that thread: given a per-top-exponent word-count guarantee (`words a >= a - 2` for every top exponent `a` not equal to the top-level waste `a0`), cumulative covering words reach `2` (i.e. `a_cov` is attained) by top exponent `4` whenever `a0 != 4`, and in every case by top exponent `5` (`third_layer_bound`). The guarantee hypothesis itself -- that an affine function over `ZMod q` with nonzero slope has a unique zero, so at most one of `a - 1` candidate offsets is wasted -- is checked directly from the bare formula in the private research record, not reproved here, since it needs `ZMod`/field machinery this module avoids by staying core-Lean-only.
 
 It formalizes the final counting argument only; it does not certify the guarantee hypothesis itself, nor any of the `qm3.py`-recursion-specific bookkeeping (the exact range of valid offsets, the origin of the affine formula) that the private research record's own computation relies on.
+
+## CollatzBoundaryParity.lean (added 30 December 2026)
+
+A self-contained module using core Lean 4.37.1 only (no Mathlib); check it with `lean CollatzBoundaryParity.lean` (about a second). No `sorry`, no `native_decide`, no added axioms; `#print axioms` shows only `propext`, `Classical.choice`, `Quot.sound`.
+
+For the K1491 thread of Collatz XXIII (positivity at every forced binary step at the boundary value `14`), it formalizes the exact integer part of the threshold lemma and of the forced-bit lemma. For any bit sequence `eps` with `eps 0 = true`, the sequence `v_0 = 42`, `v_{t+1} = 3^{eps_t}(v_t - eps_t 2^t)` (so `W_t = v_t/2^t`) has `v_1 = 123` (`vseq_one`), `v_t` odd for all `t >= 1` (`vseq_odd`), hence `W_t != 3` (`W_ne_three`), and the two admissible starts `1,0,0` and `1,1,0` give `v_3 = 123` and `363` (`forced_100`, `forced_110`). A finite check by repeated squaring (`sqmod_eq`, `order_three`) proves that `3` has order exactly `2^(n-2)` modulo `2^n` for `3 <= n <= 16`.
+
+It does not formalize the deficit-growth inequality of the threshold lemma (a real inequality) or the counting theorems of K1491; those are proved in the article.

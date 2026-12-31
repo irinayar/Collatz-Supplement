@@ -1,0 +1,15 @@
+PASS j=11: |W_j|=33 (source 33), no a in 1..P_j above B_j=15
+PASS j=12: |W_j|=46 (source 46), no a in 1..P_j above B_j=16
+PASS j=13: |W_j|=33 (source 33), no a in 1..P_j above B_j=17
+PASS j=14: |W_j|=26 (source 26), no a in 1..P_j above B_j=18
+PASS j=15: |W_j|=19 (source 19), no a in 1..P_j above B_j=19
+PASS j=16: |W_j|=5 (source 5), no a in 1..P_j above B_j=20
+PASS W_16 is contained in W_17 (source: all five B_16 witnesses are B_17 witnesses)
+INFO |U|=152, in W_17 (E_17=20, a<=P_17): 17, not in W_17: 135 (14.1s)
+PASS |U minus W_17| = 6137-6002 = 135 | 135
+PASS 16726 and 173116 lie in W_17
+INFO E_19 after shift by P_18: not in W_17: {17: 1, 18: 13, 19: 50, 20: 49, 21: 21, 22: 1}; in W_17 (of U): {20: 9, 21: 8} (25.4s)
+PASS max E_19 over shifted U is 22 (no value 23 or more)
+PASS among shifted values outside W_17 exactly one has E_19=22, the B_18 witness 86110168 | [86110168]
+FAIL min E_19 over shifted U >= 19 (source minimum 19) | 17
+summary: 11 PASS 1 FAIL

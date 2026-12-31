@@ -1,0 +1,15 @@
+PASS g = 0.949955527... 0.949955527188
+PASS entropy at 2/3 > 5/6 and 1/2<p<2/3 0.918296
+PASS band table: l, bound 2l+1, maximum exit, least witness, staying count equal the source; max <= bound {2: (2, 5, 2, 3, 0), 16: (5, 11, 6, 25, 1), 256: (9, 19, 9, 754, 0), 4096: (13, 27, 14, 6969, 1), 65536: (17, 35, 19, 100857, 2), 100000: (18, 37, 19, 216822, 1)}
+PASS exit by 2l+1 and at most l+1 starts staying l steps, all integer B in [2,3000] max(t-(2l+1))=0
+PASS real staying words of length L <= L+1 (exact rationals, several B incl. non-integers) 
+PASS 2^m-3^a != 1 for 3<=m<200 
+PASS Corollary 3 on 20000 distinct segments (B=2, all states >= 2) 
+INFO Lemma 1 ratios count/(2^(gk)/(k+1)^1.5), k=8..1024 (pre-asymptotic: the boundary f exceeds the walk scale here; run 1 wrongly expected them bounded): {8: 35.636, 16: 121.844, 32: 513.306, 64: 2172.954, 128: 5756.96, 256: 20552.268, 512: 38272.686, 1024: 83592.095}
+PASS Lemma 1 dynamic programme equals brute force, k=1..16 
+PASS walk estimate: sqrt(n) s_n for A=12p, b=4p/ln2 levels off (increments shrink by factor < 0.85 per doubling, n=2^11..2^17; run 2 used 0.75, too tight for the first doubling, ratio 0.82) {2048: np.float64(39.967), 4096: np.float64(48.57), 8192: np.float64(55.636), 16384: np.float64(60.957), 32768: np.float64(64.762), 65536: np.float64(67.411), 131072: np.float64(69.238)}
+PASS charge sum < 1/2 (first term < 1/12, ratio < 4/5) S=0.25822 t12=0.06858 ratio=0.74589
+PASS (k+1)/(k-h+2) <= (h+1)/2 for 12<=h<=k<=400 
+PASS offset 0 <= c <= (3/2)^j - 1 along 3000 orbits, 39 steps 
+PASS x_t = x_0 3^{a_t}2^{-t}P_t exactly, and 2^m-1 gives 3^i2^{m-i}-1 
+SUMMARY 13 PASS 0 FAIL

@@ -1,0 +1,10 @@
+p= 1 max Psi=2.4000 mean=1.000000 max^(1/p)=2.4000
+p= 2 max Psi=5.4066 mean=1.000000 max^(1/p)=2.3252
+p= 3 max Psi=12.1660 mean=1.000000 max^(1/p)=2.2999
+p= 4 max Psi=27.3742 mean=1.000000 max^(1/p)=2.2874
+p= 5 max Psi=61.5925 mean=1.000000 max^(1/p)=2.2798
+p= 6 max Psi=138.5833 mean=1.000000 max^(1/p)=2.2748
+p= 7 max Psi=311.8127 mean=1.000000 max^(1/p)=2.2713
+p= 8 max Psi=701.5787 mean=1.000000 max^(1/p)=2.2686
+p= 9 max Psi=1578.5527 mean=1.000000 max^(1/p)=2.2665
+p=10 max Psi=3551.7437 mean=1.000000 max^(1/p)=2.2649

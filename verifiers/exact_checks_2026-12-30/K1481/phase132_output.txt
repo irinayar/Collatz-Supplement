@@ -1,0 +1,17 @@
+PASS identity 3^{L+1} v_L - 2^{L-2} = 2^S + sum 3^j 2^{b_j} on random B=3 words
+PASS decoder recovers every integral random word (uniqueness at fixed L, m) | 301 integral words
+PASS exactly 33 pairs (m,s) pass the filters for m<=12274, all with s<=16 | pairs=33
+PASS pairs equal the 32 table rows plus m=10114 | m=10114 has s=[1]
+PASS every pair satisfies d=(9m-2)/2^{s+3} integral, d=(-1)^{s+1} mod 4, m=7 mod 9
+PASS 32 witnesses: forced tail of sum H has the suffix (1,2,1^s,2) and the word is a common replacement | []
+PASS same verdict with two other 3-adic lifts of the class digits
+PASS m=10114: shortcut from x=20229 reaches 1 in 85 gaps of sum 149 | len=85 sum=149 end=1
+PASS no v_j equals 1 for i>=2 on 3000 random words
+PASS exact reconstruction leaves only (10114,97,2i=72), (12274,85,66), (12274,86,66) | [(10114, 97, 72), (12274, 85, 66), (12274, 86, 66)]
+PASS decoded words give v_L=1+2m exactly and end with gaps (2,1) | (10114, 97): suffix 111111112121; (12274, 85): suffix 311122111121; (12274, 86): suffix 311122111121
+PASS L=97 for m=10114: last 62 gaps sum 104, start margin -17, the replacement gives margin 1 and residues 0,0 | [(1, 0), (1, 0)]
+PASS forced short suffix agrees with every decoded word below the boundary H<L-2
+INFO 12274 L=85: decoded word (backward) and forced tail agree for the first 49 gaps; decoded s-run: 121111221113
+INFO 12274 L=86: decoded word (backward) and forced tail agree for the first 50 gaps; decoded s-run: 121111221113
+PASS 2^s | 9m-2 < 2^17 for m<=12274, so s<=16 and N=L-2-s>=49
+SUMMARY 14 PASS 0 FAIL

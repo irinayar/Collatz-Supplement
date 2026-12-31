@@ -1,0 +1,13 @@
+PASS h>=3: replacement (h-2,2) / (h-2,2,1^(r-2),3) is legal, ends at (Y-1)/2 resp. 2Y-1, 1 mod 4, not 2 mod 3, same gap count, margin 3+1 resp. 3-1 480
+PASS h=2: no common nonempty continuation from Z; the only one-sided ones are the full run + final 2 or 4 (r<=24) 
+PASS h>=3: a common continuation exists (r<=24, h<=10) 216
+PASS block results unchanged when the modulus is raised from 3^(r+3) to 3^(r+6) 
+PASS examples r=1..6: congruence for i, p>L+6, least even H, q even, y0=c mod 9, base path, alternative word ends at U=1 resp. 4, one-sided finals [(1, 66, 133), (2, 579, 1159), (3, 255, 511), (4, 6330, 12661), (5, 18723, 37447), (6, 7788, 15577)]
+PASS v_1=(4^i+26)/72, v_2=(4^i+44)/54, v_L=1+2^r(4^i-10)/(54*3^r)=6 mod 9, all dyadic 
+PASS z_L = (c+1)/8 - 6 mod 9 gives the pair (1,4) 
+PASS every unit w mod 3^7 has a normalizing word of at most 3 gaps and gain >= -1 (depends on w mod 27 only) 
+PASS for L>=2 the two class endpoints w agree mod 81 
+PASS 2^66 < 3^42 
+PASS L>=67: m>=1 gives k>=4, then m even gives k>=27 (checked L=67..1999) 
+PASS v_j <= 2^(S_j-j) on random gap words 
+SUMMARY 12 PASS 0 FAIL

@@ -1,0 +1,77 @@
+PASS U' = U + 6*2^{-B} mod 9 equals U+3 (B odd), U+6 (B even)
+FAIL for B=1,2,3 the one-sided-without-common terminal cases are exactly the source's seven rows  [(1, 1, 4, (2,), ()), (1, 4, 7, (), (2,)), (2, 2, 8, (), (3,)), (2, 4, 1, (), (2,)), (2, 5, 2, (3,), ()), (2, 7, 4, (2,), ()), (3, 1, 4, (2,), (4,)), (3, 2, 5, (), (3,)), (3, 8, 2, (3,), ())]
+PASS source table covers L=1..66 with C = max(P_1,P_7) in every row
+PASS pruned and unpruned searches agree on every boundary test for L=1..30 (3 predicates each)
+L=1 ok nodes 10  0.0s
+L=2 ok nodes 11  0.0s
+L=3 ok nodes 11  0.0s
+L=4 ok nodes 14  0.0s
+L=5 ok nodes 24  0.0s
+L=6 ok nodes 24  0.0s
+L=7 ok nodes 20  0.0s
+L=8 ok nodes 29  0.0s
+L=9 ok nodes 65  0.0s
+L=10 ok nodes 63  0.0s
+L=11 ok nodes 57  0.0s
+L=12 ok nodes 43  0.0s
+L=13 ok nodes 60  0.0s
+L=14 ok nodes 83  0.0s
+L=15 ok nodes 81  0.0s
+L=16 ok nodes 77  0.0s
+L=17 ok nodes 154  0.0s
+L=18 ok nodes 81  0.0s
+L=19 ok nodes 240  0.0s
+L=20 ok nodes 277  0.0s
+L=21 ok nodes 289  0.0s
+L=22 ok nodes 279  0.0s
+L=23 ok nodes 261  0.0s
+L=24 ok nodes 242  0.0s
+L=25 ok nodes 2917  0.0s
+L=26 ok nodes 2680  0.0s
+L=27 ok nodes 2365  0.0s
+L=28 ok nodes 2223  0.0s
+L=29 ok nodes 2103  0.0s
+L=30 ok nodes 2051  0.0s
+L=31 ok nodes 2039  0.0s
+L=32 ok nodes 8959  0.0s
+L=33 ok nodes 8753  0.0s
+L=34 ok nodes 13409  0.1s
+L=35 ok nodes 13029  0.1s
+L=36 ok nodes 49718  0.2s
+L=37 ok nodes 55801  0.3s
+L=38 ok nodes 76529  0.4s
+L=39 ok nodes 75924  0.3s
+L=40 ok nodes 75550  0.3s
+L=41 ok nodes 75345  0.3s
+L=42 ok nodes 106080  0.5s
+L=43 ok nodes 105506  0.5s
+L=44 ok nodes 128359  0.5s
+L=45 ok nodes 128052  0.5s
+L=46 ok nodes 127934  0.5s
+L=47 ok nodes 1738000  7.2s
+L=48 ok nodes 1736379  5.9s
+L=49 ok nodes 1735374  4.8s
+L=50 ok nodes 1734766  3.4s
+L=51 ok nodes 1734494  4.7s
+L=52 ok nodes 1734286  5.0s
+L=53 ok nodes 1734253  7.4s
+L=54 ok nodes 2790970  13.0s
+L=55 ok nodes 2790814  12.9s
+L=56 ok nodes 2790796  12.2s
+L=57 ok nodes 2790704  11.4s
+L=58 ok nodes 2790649  11.2s
+L=59 ok nodes 2790666  11.4s
+L=60 ok nodes 2790668  11.2s
+L=61 ok nodes 2790646  11.2s
+L=62 ok nodes 2790642  11.4s
+L=63 ok nodes 6235307  25.3s
+L=64 ok nodes 6235270  25.9s
+L=65 ok nodes 92157313  401.7s
+L=66 ok nodes 87835869  405.4s
+PASS boundary tests confirm P_1, P_7 and a common word at max(P_1,P_7) for every L=1..66  total nodes 230795687
+PASS single-sided cases at L=36,37,42,43,65,66 only  [36, 37, 42, 43, 65, 66]
+info: (L, B, U candidates, i, gaps): [(36, 1, (4,), 15, 38), (37, 1, (1,), 15, 39), (42, 2, (7,), 16, 44), (43, 1, (4,), 16, 45), (65, 2, (7,), 22, 67), (66, 1, (4,), 22, 68)]
+PASS (B,U) of the single-sided witnesses equal the source's (1,4),(1,1),(2,7),(1,4),(2,7),(1,4)
+PASS least i: earlier witness i=22 and common witness i=25 (L=65), 27 (L=66)  {65: (22, 25), 66: (22, 27)}
+TABLE 1:3/3/3 2:6/6/6 3:6/6/6 4:7/7/7 5:9/9/9 6:9/9/9 7:9/9/9 8:9/9/9 9:12/12/12 10:13/13/13 11:13/13/13 12:13/13/13 13:13/13/13 14:13/13/13 15:13/13/13 16:13/13/13 17:13/13/13 18:13/13/13 19:19/19/19 20:19/19/19 21:19/19/19 22:19/19/19 23:19/19/19 24:19/19/19 25:25/25/25 26:25/25/25 27:25/25/25 28:25/25/25 29:25/25/25 30:25/25/25 31:25/25/25 32:27/27/27 33:27/27/27 34:31/31/31 35:31/31/31 36:33/31/33 37:31/33/33 38:33/33/33 39:33/33/33 40:33/33/33 41:33/33/33 42:33/37/37 43:37/33/37 44:37/37/37 45:37/37/37 46:37/37/37 47:39/39/39 48:39/39/39 49:39/39/39 50:39/39/39 51:39/39/39 52:39/39/39 53:39/39/39 54:43/43/43 55:43/43/43 56:43/43/43 57:43/43/43 58:43/43/43 59:43/43/43 60:43/43/43 61:43/43/43 62:43/43/43 63:45/45/45 64:45/45/45 65:45/51/51 66:55/45/55
+SUMMARY 7 PASS 1 FAIL

@@ -1,0 +1,46 @@
+PASS -17 cycle: 11 points, 7 odd  [-17, -25, -37, -55, -82, -41, -61, -91, -136, -68, -34]
+info: from -17 the smallest slope over one period is 2187/2048 at j=11
+info: from -25 the smallest slope over one period is 729/1024 at j=10
+info: from -37 the smallest slope over one period is 243/512 at j=9
+info: from -41 the smallest slope over one period is 27/64 at j=6
+info: from -61 the smallest slope over one period is 9/32 at j=5
+PASS smallest slopes 2187/2048 (j=11), 729/1024 (10), 243/512 (9), 27/64 (6), 9/32 (5) as in the source
+PASS every forward slope from -17 exceeds 1 for j <= 440 (and the period gain 2187/2048 > 1 gives all j)
+PASS descent lemma: on n = x0 mod 2^j, T^j(n) = (3^o/2^j) n + c exactly for x0 = -25,-37,-41,-61 (400 members each)
+PASS basin census: 174385 odd basin integers of the -17 cycle with |u| <= 10^6 (source)  174385
+PASS entry positions 1,2,3,4,6,7,8,10 (source)  [1, 2, 3, 4, 6, 7, 8, 10]
+info: longest path (o+e) 345 (source 345)
+PASS Lemma weight (sharper pi): (3/2)^o 2^-e <= |x_i| pi(o)/|u| on all enumerated basin integers
+PASS t-free certificates impossible beyond M: max |x_i| sqrt(S_i(v)) = 71.1 < 10^6
+info: basin tails at M=1e6: 0.0589 0.0600 0.0612 0.0624 0.0635 0.0647 0.0659 (source 0.0589..0.0659)
+info: slice (0,1): basin 0.445897  j=0 1.000000  tail 0.0589  bound 1.000000  t-free False/False
+info: slice (0,2): basin 0.159528  j=0 0.000000  tail 0.0589  bound 0.218411  t-free False/False
+PASS slice (0,2): no t-free certificate, my bound 0.218411 <= source 0.218412 + 1e-5
+info: slice (1,1): basin 0.235485  j=0 1.001126  tail 0.0600  bound 1.000000  t-free False/False
+info: slice (1,2): basin 0.084700  j=0 0.018506  tail 0.0600  bound 0.163244  t-free False/False
+PASS slice (1,2): no t-free certificate, my bound 0.163244 <= source 0.163245 + 1e-5
+info: slice (2,1): basin 0.026043  j=0 0.052182  tail 0.0612  bound 0.139413  t-free False/False
+PASS slice (2,1): no t-free certificate, my bound 0.139413 <= source 0.139414 + 1e-5
+info: slice (2,2): basin 0.064084  j=0 0.154163  tail 0.0612  bound 0.279434  t-free False/False
+PASS slice (2,2): no t-free certificate, my bound 0.279434 <= source 0.279436 + 1e-5
+info: slice (3,1): basin 0.009585  j=0 1.251631  tail 0.0624  bound 1.000000  t-free False/False
+info: slice (3,2): basin 0.023912  j=0 0.334494  tail 0.0624  bound 0.420759  t-free False/False
+PASS slice (3,2): no t-free certificate, my bound 0.420759 <= source 0.420761 + 1e-5
+info: slice (4,1): basin 0.024593  j=0 0.066752  tail 0.0635  bound 0.154884  t-free False/False
+PASS slice (4,1): no t-free certificate, my bound 0.154884 <= source 0.154884 + 1e-5
+info: slice (4,2): basin 0.019044  j=0 0.067654  tail 0.0635  bound 0.150237  t-free False/False
+PASS slice (4,2): no t-free certificate, my bound 0.150237 <= source 0.150238 + 1e-5
+info: slice (5,1): basin 0.009754  j=0 0.117238  tail 0.0647  bound 0.191714  t-free False/False
+PASS slice (5,1): no t-free certificate, my bound 0.191714 <= source 0.191715 + 1e-5
+info: slice (5,2): basin 0.023322  j=0 0.039182  tail 0.0647  bound 0.127226  t-free False/False
+PASS slice (5,2): no t-free certificate, my bound 0.127226 <= source 0.127228 + 1e-5
+info: slice (6,1): basin 0.021855  j=0 0.087816  tail 0.0659  bound 0.175576  t-free False/False
+PASS slice (6,1): no t-free certificate, my bound 0.175576 <= source 0.175577 + 1e-5
+info: slice (6,2): basin 0.026065  j=0 0.272581  tail 0.0659  bound 0.364552  t-free False/False
+PASS slice (6,2): no t-free certificate, my bound 0.364552 <= source 0.364553 + 1e-5
+PASS slices (0,1),(1,1),(3,1) covered (bound 1) as in the source
+PASS backward word once round the cycle: 7 O, 4 D, gain log(2187/2048) > 0, legal on integers
+PASS ghost measure of {-17} x Z_3 >= 0.429163 >= 0.4291 (source 0.429163; the v>=7 slices have measure 3^-7, not 3^-9)
+info: with the source's printed 3^-9 the bound would read 0.429570
+PASS classes 2^K-17 mod 2^K, K=2..13: 12 classes, 9 new against -1 and -5, 23 from -1,-5, 32 distinct  ['15 mod 2^5', '47 mod 2^6', '111 mod 2^7', '239 mod 2^8', '495 mod 2^9', '1007 mod 2^10', '2031 mod 2^11', '4079 mod 2^12', '8175 mod 2^13']
+SUMMARY 23 PASS 0 FAIL
